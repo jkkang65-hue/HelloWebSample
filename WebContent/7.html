@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+	<script>
+// function isEmail(string) {
+	
+// 	var regExp = /\w+@\w+\.\w+/;
+	
+// 	return regExp.test(string);
+	
+// }
+
+//	console.log('isEmail : ' + isEmail('jkkang@a.naver.com'));
+
+// 	function validateEmail(email)
+// 	{
+// 		var re = /^([\w-]+(?:\.[\w-]+)*)@((?:[\w-]+\.)*\w[\w-]{0,66})\.([a-z]{2,6}(?:\.[a-z]{2})?)$/i;
+		
+// 		return re.test(email);
+// 	}
+	
+// 	var email = 'julki.kang@hanmail.net';
+	
+// 	console.log(email + ' : ' + validateEmail(email));
+	
+	
+	function validateHandyPhone(phone) {
+		//var regExp = /^\d{3}-\d{3,4}-\d{4}$/;
+		var regExp = /^01([0|1|6|7|8|9]?)-?([0-9]{3,4})-?([0-9]{4})$/;
+		
+		return regExp.test(phone);
+	}
+	
+	var phone = "010-4055-5371";
+	
+	console.log(phone + ' = ' + validateHandyPhone(phone));
+	
+	
+	
+	
+	</script>
+	
+	
+
+	
+	
+</head>
+<body>
+
+</body>
+</html>

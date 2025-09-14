@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+	<script>
+		var regExp = /a/;
+		var string = 'Javascript jQuery Ajax';
+		
+		var output = string.replace(regExp, function (value) {
+			return '+' + value + '+';
+		});
+		
+		console.log('output : ' + output);
+	</script>
+</head>
+<body>
+
+</body>
+</html>

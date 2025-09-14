@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+	<script>
+		var regExp = /script/;
+		var string = 'Javascript jQuery Ajax';
+		
+		//var output = regExp.test(string);
+		var output = string.split(regExp);
+		console.log('output1 : ' + output);
+		
+		var output = string.match(regExp);
+		console.log('output2 : ' + output);
+		
+		var output = string.replace(regExp, 'ssssss');
+		console.log('output3 : ' + output);
+		
+		var output = string.search(regExp);
+		console.log('output2 : ' + output);
+
+
+	</script>
+</head>
+<body>
+
+</body>
+</html>
